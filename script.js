@@ -346,3 +346,22 @@ function checkRelationshipGame() {
     document.getElementById("relationshipResult").innerText =
         "Your Score: " + score + "/5 ❤️ " + message;
 }
+
+
+function showSection(sectionId) {
+    const sections = document.querySelectorAll(".content-section");
+
+    sections.forEach(section => {
+        section.classList.remove("active");
+    });
+
+    const selectedSection = document.getElementById(sectionId);
+
+    if (selectedSection) {
+        selectedSection.classList.add("active");
+        selectedSection.scrollIntoView({
+            behavior: "smooth",
+            block: "start"
+        });
+    }
+}
