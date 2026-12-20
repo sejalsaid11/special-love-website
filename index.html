@@ -1,0 +1,325 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aapli Chotishi Duniya ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Face Scan Screen -->
+    <section id="lockScreen" class="screen">
+        <div class="glass-card">
+            <h1>Hey Majhya Pilya! ❤️</h1>
+            <p>Thamb jara majha baccha! Adhi tuji olakh tar de.</p>
+
+            <video id="camera" autoplay muted playsinline></video>
+            <canvas id="faceCanvas" hidden></canvas>
+
+            <button onclick="startCamera()">📸 Camera Start Kar</button>
+            <button onclick="verifyFace()">❤️ Majhi Olakh De</button>
+
+            <p id="scanMessage">Chal baghu, camera kade bagh majhya pilya! 😘</p>
+
+            <p>Camera chalat nasel tar password vapर.</p>
+            <input type="password" id="passwordInput" placeholder="Enter Password">
+            <button onclick="checkPassword()">Unlock ❤️</button>
+        </div>
+    </section>
+
+    <!-- Welcome Screen -->
+    <section id="welcomeScreen" class="screen hidden">
+        <div class="glass-card">
+            <h1>Majha pilya aala! 😎❤️</h1>
+            <h2>(DK Don) 🔥</h2>
+            <button onclick="enterWorld()">
+                Chal Aapli Chotishi Duniya Bghuya! 🌙💗
+            </button>
+        </div>
+    </section>
+
+    <!-- Main Website -->
+    <main id="websiteContent" class="hidden">
+
+        <header>
+            <h1>Welcome To Our World 💗</h1>
+            <p>Ek chotishi duniya... fakt aaplya doghanchi! 🌙</p>
+            <button onclick="toggleMusic()" id="musicButton">🎵 Play Music</button>
+            <audio id="backgroundMusic" loop>
+                <source src="music/love.mp3" type="audio/mpeg">
+            </audio>
+        </header>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#memories">Memories</a>
+            <a href="#letter">Love Letter</a>
+            <a href="#surprises">Surprises</a>
+            <a href="#game">Love Game</a>
+            <a href="#quiz">Love Quiz 💗</a>
+            <a href="#relationshipGame">Relationship Game 😂</a>
+            <a href="#future">Future</a>
+        </nav>
+
+        <section id="home" class="content-section">
+            <h2>Welcome To Our Little World 🥹❤️</h2>
+            <p>Jithe tu aahes, tithe majha favourite place aahe!</p>
+            <p>Our story is my favourite story. 💕</p>
+        </section>
+
+      
+<section id="memories" class="content-section">
+    <h2>Aaplya Aathavani 📸❤️</h2>
+    <p>Pratyek photo ani video madhye aapli ek sundar aathavan aahe! 🥹</p>
+
+    <!-- PHOTO GALLERY -->
+    <h3 class="gallery-heading">Our Beautiful Photos 📸</h3>
+
+    <div class="gallery">
+
+        <div class="photo-card">
+            <img src="images/photo1.jpg" alt="Our Memory 1">
+            <p>My Favourite Memory ❤️</p>
+        </div>
+
+        <div class="photo-card">
+            <img src="images/photo2.jpg" alt="Our Memory 2">
+            <p>My Favourite Person 🥰</p>
+        </div>
+
+        <div class="photo-card">
+            <img src="images/photo3.jpg" alt="Our Memory 3">
+            <p>Forever Special 💗</p>
+        </div>
+
+        <div class="photo-card">
+            <img src="images/photo4.jpg" alt="Our Memory 4">
+            <p>Sweet Memories 🌹</p>
+        </div>
+
+        <div class="photo-card">
+            <img src="images/photo5.jpg" alt="Our Memory 5">
+            <p>Just You and Me 💋</p>
+        </div>
+
+        <div class="photo-card">
+            <img src="images/photo6.jpg" alt="Our Memory 6">
+            <p>My Happy Place 🖤</p>
+        </div>
+
+    </div>
+
+    <!-- VIDEO GALLERY -->
+    <h3 class="gallery-heading">Our Special Videos 🎥</h3>
+
+    <div class="video-gallery">
+
+        <div class="video-card">
+            <video controls preload="metadata">
+                <source src="videos/video1.mp4" type="video/mp4">
+            </video>
+            <p>Our Special Moment ❤️</p>
+        </div>
+
+        <div class="video-card">
+            <video controls preload="metadata">
+                <source src="videos/video2.mp4" type="video/mp4">
+            </video>
+            <p>Our Cute Memories 🥰</p>
+        </div>
+
+        <div class="video-card">
+            <video controls preload="metadata">
+                <source src="videos/video3.mp4" type="video/mp4">
+            </video>
+            <p>Unforgettable Moments 🌹</p>
+        </div>
+
+        <div class="video-card">
+            <video controls preload="metadata">
+                <source src="videos/video4.mp4" type="video/mp4">
+            </video>
+            <p>Us Forever 🖤❤️</p>
+        </div>
+
+    </div>
+
+</section>
+
+        <section id="letter" class="content-section">
+            <h2>Majha Manatla 💌</h2>
+            <div class="letter">
+                <p>Majhya pilya, ❤️</p>
+                <p>
+                    Tu majhya life madhla ek khup special part aahes.
+                    Tujhyasobat ghalavlela pratyek moment majhyasathi
+                    precious aahe. Tujha hasna, tujhya sobat bolna,
+                    ani tujhya sobat asna... saglach mala avadta.
+                </p>
+                <p>
+                    Kiti hi bhandlo tari tu majha favourite person
+                    rahshil. Mala fakt tujhya sobat khup sarya
+                    sundar aathavani banvaychya aahet.
+                </p>
+                <p>Always yours! ❤️</p>
+            </div>
+        </section>
+
+        <section id="surprises" class="content-section">
+            <h2>Surprise Box 🎁</h2>
+            <p>Ek button click kar ani surprise bagh!</p>
+
+            <div class="surprise-buttons">
+                <button onclick="openSurprise('miss')">Miss Me? 🥺</button>
+                <button onclick="openSurprise('hug')">Need A Hug? 🤗</button>
+                <button onclick="openSurprise('kiss')">Need A Kiss? 😘</button>
+                <button onclick="openSurprise('love')">Love Me? ❤️</button>
+                <button onclick="openSurprise('sad')">Feeling Sad? 🥹</button>
+                <button onclick="openSurprise('happy')">Need A Smile? 😊</button>
+                <button onclick="openSurprise('memory')">Our Memories 📸</button>
+                <button onclick="openSurprise('forever')">Us Forever? 💍</button>
+            </div>
+        </section>
+
+        <section id="game" class="content-section">
+            <h2>Aapla Love Game 🎮</h2>
+            <p>Baghu ya majhya pilyala majhyabaddal kiti mahit aahe! 😜</p>
+
+            <h3>Who is more romantic?</h3>
+            <button onclick="gameAnswer('You are! ❤️')">You ❤️</button>
+            <button onclick="gameAnswer('Obviously me! 😎')">Me 😎</button>
+
+            <h3>What is my favourite place?</h3>
+            <button onclick="gameAnswer('Right beside you! 🥰')">With You</button>
+            <button onclick="gameAnswer('Anywhere with you! 💗')">Anywhere</button>
+
+            <p id="gameResult"></p>
+        </section>
+
+
+<section id="quiz" class="content-section">
+    <h2>How Well Do You Know Me? 💗</h2>
+    <p>Baghu ya majhya pilyala majhyabaddal kiti mahit aahe! 😘</p>
+
+    <div class="quiz-question">
+        <h3>1. What is my favourite thing to do?</h3>
+        <label><input type="radio" name="q1" value="a"> Talking with you ❤️</label>
+        <label><input type="radio" name="q1" value="b"> Sleeping 😴</label>
+        <label><input type="radio" name="q1" value="c"> Shopping 🛍️</label>
+    </div>
+
+    <div class="quiz-question">
+        <h3>2. What makes me happiest?</h3>
+        <label><input type="radio" name="q2" value="a"> Money 💰</label>
+        <label><input type="radio" name="q2" value="b"> Your smile 🥰</label>
+        <label><input type="radio" name="q2" value="c"> Chocolates 🍫</label>
+    </div>
+
+    <div class="quiz-question">
+        <h3>3. What do I love calling you?</h3>
+        <label><input type="radio" name="q3" value="a"> Pilya ❤️</label>
+        <label><input type="radio" name="q3" value="b"> Baby</label>
+        <label><input type="radio" name="q3" value="c"> Mr. Perfect 😎</label>
+    </div>
+
+    <div class="quiz-question">
+        <h3>4. What do I need when I am sad?</h3>
+        <label><input type="radio" name="q4" value="a"> Food 🍕</label>
+        <label><input type="radio" name="q4" value="b"> Your hug 🤗</label>
+        <label><input type="radio" name="q4" value="c"> Sleep 😴</label>
+    </div>
+
+    <div class="quiz-question">
+        <h3>5. How much do I love you?</h3>
+        <label><input type="radio" name="q5" value="a"> A little 😜</label>
+        <label><input type="radio" name="q5" value="b"> Very much ❤️</label>
+        <label><input type="radio" name="q5" value="c"> Beyond infinity! ♾️</label>
+    </div>
+
+    <button onclick="checkQuiz()">Submit My Answers 💗</button>
+
+    <h3 id="quizResult"></h3>
+</section>
+
+
+<section id="relationshipGame" class="content-section">
+    <h2>Who Knows Our Relationship Better? 😂❤️</h2>
+    <p>Baghu pilya, tu mala kiti olakhtos! 😘</p>
+
+    <div class="quiz-question">
+        <h3>1. Mi ragavlyavar tu kay kartos?</h3>
+        <label><input type="radio" name="r1" value="a"> Mala manavtos ❤️</label>
+        <label><input type="radio" name="r1" value="b"> Mala ekti sodtos 🥺</label>
+        <label><input type="radio" name="r1" value="c"> Tu pan ragavtos 😂</label>
+    </div>
+
+    <div class="quiz-question">
+        <h3>2. Jast drama kon karta?</h3>
+        <label><input type="radio" name="r2" value="a"> Mi 🙈</label>
+        <label><input type="radio" name="r2" value="b"> Tu 😜</label>
+        <label><input type="radio" name="r2" value="c"> Doghe pan 🤣</label>
+    </div>
+
+    <div class="quiz-question">
+        <h3>3. Pahila sorry kon bolta?</h3>
+        <label><input type="radio" name="r3" value="a"> Mi 🥺</label>
+        <label><input type="radio" name="r3" value="b"> Tu ❤️</label>
+        <label><input type="radio" name="r3" value="c"> Doghe pan ekatra 😘</label>
+    </div>
+
+    <div class="quiz-question">
+        <h3>4. Jast romantic kon aahe?</h3>
+        <label><input type="radio" name="r4" value="a"> Mi 🙈</label>
+        <label><input type="radio" name="r4" value="b"> Tu ❤️</label>
+        <label><input type="radio" name="r4" value="c"> Doghe pan equally romantic 🥰</label>
+    </div>
+
+    <div class="quiz-question">
+        <h3>5. Jasta chuka kon karto?</h3>
+        <label><input type="radio" name="r5" value="a"> Mi 🙈</label>
+        <label><input type="radio" name="r5" value="b"> Tu 😜</label>
+        <label><input type="radio" name="r5" value="c"> Doghe pan 🤣</label>
+    </div>
+
+    <button onclick="checkRelationshipGame()">
+        Show My Relationship Score ❤️
+    </button>
+
+    <h3 id="relationshipResult"></h3>
+</section>
+```
+
+        <section id="future" class="content-section">
+            <h2>Aapla Future 💍</h2>
+            <p>Khup sari dreams, khup sari adventures...</p>
+            <p>Ek sundar future, jithe tu ani mi sobat asu. ❤️</p>
+            <p>One day, all our little dreams will become memories. 🌸</p>
+        </section>
+
+        <section class="content-section ending">
+            <h2>Ek Goshta Sangaychi Ahe... 🥺</h2>
+            <button onclick="finalSurprise()">Click Kar Majhya Pilya ❤️</button>
+            <p id="finalMessage"></p>
+        </section>
+
+        <footer>
+            Made With Endless Love ❤️ Just For You!
+        </footer>
+
+    </main>
+
+    <!-- Surprise Popup -->
+    <div id="surpriseModal" class="modal hidden">
+        <div class="modal-box">
+            <button class="close-button" onclick="closeSurprise()">✖</button>
+            <h2 id="surpriseTitle"></h2>
+            <p id="surpriseMessage"></p>
+        </div>
+    </div>
+<script src="https://cdn.jsdelivr.net/npm/face-api.js@0.22.2/dist/face-api.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
