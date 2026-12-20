@@ -437,3 +437,13 @@ footer {
     margin-top: 25px;
     text-shadow: 0 0 12px #ff2448;
 }
+
+/* SHOW ONE SECTION AT A TIME */
+.content-section {
+    display: none;
+    scroll-margin-top: 90px;
+}
+
+.content-section.active {
+    display: block;
+}
